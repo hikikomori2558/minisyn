@@ -1,0 +1,24 @@
+# артефакты сборки
+out/
+minisyn
+minisyn-fresh
+*.o
+a.out
+
+# тулчейны (630+ МБ, скачиваются build-all.sh и пиннятся SHA256SUMS)
+toolchains/
+toolchains-local/
+
+# данные прогонов: карты сети заказчика — никогда в репозиторий
+hosts.txt
+results/
+resume.conf
+recover.conf
+
+# тестовые цели/логи
+bare-probe
+bare-bin
+*.pcap
+
+# служебное
+.DS_Store
