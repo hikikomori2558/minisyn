@@ -1,5 +1,11 @@
 # minisyn
 
+## Проверка доступности TCP-портов в Linux
+
+Для диагностики сети на устройствах с ограниченной памятью я написал компактную утилиту на C. Она выводит IP-адрес и номер каждого открытого порта отдельной строкой. Такой вывод удобно сохранить или передать другому инструменту. Для x86, ARM и MIPS предусмотрена кросс-компиляция. В тестах есть 44 проверки, включая обработку ошибочных адресов и диапазонов портов.
+
+[Проверки входных данных](https://github.com/hikikomori2558/minisyn/blob/e1ce47e3a4e1d71c22021cd2f30047f545b9a786/tests/test_parse.c#L25) · [Цели сборки](https://github.com/hikikomori2558/minisyn/blob/e1ce47e3a4e1d71c22021cd2f30047f545b9a786/build-all.sh#L39)
+
 A stealth-leaning, stateless TCP SYN port scanner in **a single ~1000-line pure C file**.
 No malloc, no stdio, no threads, no libpcap — one raw socket, hand-rolled headers,
 zero heap. Built to be cross-compiled to anything with a libc: from modern servers
